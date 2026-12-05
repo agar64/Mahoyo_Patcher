@@ -11,5 +11,5 @@ class ScriptManager:
             return f.readlines()
 
     def set_script(self, script: list[str]) -> None:
-        with open(self.output_path, mode="w", encoding="utf-8") as f:
+        with open(self.output_path, mode="w", encoding="utf-8", newline="\r\n") as f:
             f.writelines(script)
