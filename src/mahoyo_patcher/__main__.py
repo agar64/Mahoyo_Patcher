@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 # Execute with
-# $ python3 -m lain_upload
+# $ python3 -m mahoyo_patcher
 
 from mahoyo_patcher.app import main
 
