@@ -1,0 +1,3 @@
+[submodule "mahoyo_tools"]
+	path = src/mahoyo_tools
+	url = git@github.com:loicfrance/mahoyo_tools.git

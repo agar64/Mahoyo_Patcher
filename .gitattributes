@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+tests/fixtures/*.txt -text linguist-generated
+*.ico binary
